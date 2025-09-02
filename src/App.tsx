@@ -23,10 +23,10 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       <div className="flex flex-col lg:flex-row lg:h-screen">
         {/* Preview Canvas - Full width on mobile, 70% on desktop */}
-        <div className="flex-1 lg:flex-[0.7] flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800 min-h-[50vh] lg:min-h-0 p-4">
+        <div className="flex-1 lg:flex-[0.7] flex items-center justify-center min-h-[50vh] lg:min-h-0 p-4">
           <HeadlinePreview {...headlineState} />
         </div>
 

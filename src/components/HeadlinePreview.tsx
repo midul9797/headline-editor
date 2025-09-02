@@ -70,7 +70,7 @@ export default function HeadlinePreview({
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-8 text-center">
+    <div className="max-w-4xl mx-auto px-8 text-center ">
       <motion.h1
         style={getTextStyle()}
         className="font-bold text-balance"
